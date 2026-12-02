@@ -3,7 +3,7 @@ name: Update GitHub Language Statistics
 
 on:
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "0 0 * * 1"
 
   workflow_dispatch:
 

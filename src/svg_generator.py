@@ -21,7 +21,7 @@ MUTED_COLOR = "#8B949E"
 
 BAR_BACKGROUND = "#30363D"
 
-TITLE = "Code by Language"
+TITLE = "Github Language Statistic"
 SUBTITLE = "Programming language distribution"
 
 
